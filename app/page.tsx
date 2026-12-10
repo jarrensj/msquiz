@@ -1,6 +1,6 @@
-import Quiz from "./quiz";
+import Quiz, { type QuizQuestion } from "./quiz";
 
-const questions = [
+const questions: QuizQuestion[] = [
   {
     question: "How much EXP does a Green Slime give?",
     answer: 12,
@@ -84,6 +84,11 @@ const questions = [
     answer: 600,
     unit: "mesos",
     options: [400, 450, 500, 600, 700],
+  },
+  {
+    question: "Which cities have the VIP Taxi?",
+    answers: ["Ellinia", "Lith Harbor", "Perion"],
+    options: ["Ellinia", "Henesys", "Kerning City", "Lith Harbor", "Perion"],
   },
 ];
 
